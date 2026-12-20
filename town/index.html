@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <title>一盏好戏 · 梦入江南 · 水镇长卷</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-BvxZ-knT.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/graphics-De-_PvAi.js">
+    <link rel="modulepreload" crossorigin href="./assets/physics-DJiVW-ZU.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-D59S0a54.css">
+  </head>
+  <body>
+    <main id="game"></main>
+    <div id="hud" hidden>
+      <div id="time" class="bar">
+        <button data-act="clock" id="timeText"></button><i></i
+        ><button id="cash" data-act="ledger" aria-label="随身账本"></button>
+      </div>
+      <nav id="nav"></nav>
+      <div id="signs"></div>
+      <div id="help"></div>
+      <div id="task"></div>
+      <div id="stick"><div></div></div>
+      <div id="action"></div>
+      <div id="edit"></div>
+    </div>
+    <button id="reveal" hidden data-act="hide">显 示</button>
+    <div id="shade" hidden><section id="sheet"></section></div>
+    <div id="notice" role="status"></div>
+    <section id="cover">
+      <div class="opening">
+        <img src="./logo.webp" alt="一盏好戏" width="620" height="207" />
+        <h1>梦 入 江 南</h1>
+        <p>枕水人家，灯火可亲</p>
+        <button disabled id="enter" data-act="enter">铺 展 画 卷 …</button>
+        <div id="before">
+          <button data-act="guide">游玩指南</button><em>✧</em><button data-act="import">导入存档</button>
+        </div>
+      </div>
+      <footer>水镇长卷　 ·　 叁之一 <i></i> <span>梦入江南</span></footer>
+    </section>
+    <input type="file" id="file" accept=".json" hidden />
+  </body>
+</html>
